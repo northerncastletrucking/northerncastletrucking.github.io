@@ -1,16 +1,21 @@
-## Hi there 👋
+Northern Castle Trucking Ltd.
 
-<!--
-**stefansoucy-svg/stefansoucy-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Northern Castle Trucking Ltd. is a Calgary-based vehicle transportation company serving dealerships, automotive manufacturers, auctions and commercial customers across Canada.
 
-Here are some ideas to get you started:
+We operate our own fleet of car carriers and work with experienced drivers to provide dependable car shipping throughout Canada and cross-border markets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our services include:
+
+Automotive transportation across Canada
+
+Dealership and OEM vehicle logistics
+
+Auction vehicle transportation
+
+Vehicle storage in Calgary, Edmonton and Vancouver
+
+Cross-border vehicle transportation and export
+
+Learn more about Northern Castle Trucking:
+
+https://northerncastletrucking.com
