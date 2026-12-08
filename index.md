@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="NCT%20Logo.jpg" alt="Northern Castle Trucking Ltd logo" width="350">
+</p>
+
 # Northern Castle Trucking Ltd.
 
 ## Professional Vehicle Transportation Across Canada
