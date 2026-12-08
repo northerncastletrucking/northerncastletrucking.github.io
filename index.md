@@ -74,3 +74,7 @@ Northern Castle Trucking operates its own fleet and provides direct vehicle tran
 For vehicle transportation inquiries, service information and quotes, visit our official website:
 
 [Northern Castle Trucking Ltd. – Vehicle Transportation Across Canada](https://northerncastletrucking.com/)
+
+## Contact Northern Castle Trucking
+
+For vehicle transportation quotes or business inquiries, [contact our team](https://northerncastletrucking.com/contact/contact).
