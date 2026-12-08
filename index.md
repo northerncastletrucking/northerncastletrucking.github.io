@@ -10,6 +10,10 @@ Northern Castle Trucking Ltd. is a Calgary-based automotive transportation compa
 
 We operate our own fleet and provide transportation solutions for dealerships, manufacturers, auctions and commercial customers.
 
+## Car Shipping Services
+
+Looking to ship a vehicle? Learn more about our [car shipping services in Calgary and across Canada](https://northerncastletrucking.com/services/car-shipping-calgary).
+
 ### Our Services
 - Car shipping across Canada
 - Automotive logistics
